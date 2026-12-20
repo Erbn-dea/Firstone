@@ -1,0 +1,4 @@
+# 不需要提交到github上的文件
+
+# WorkBuddy 工作目录（会话记忆与日志）
+.workbuddy/
